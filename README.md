@@ -1,2 +1,0 @@
-# WordForge
-A Research Website
